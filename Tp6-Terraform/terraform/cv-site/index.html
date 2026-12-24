@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Houssem Mbarki - DevOps Engineer</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            background: #ffffff;
+            color: #111111;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 14px;
+            line-height: 1.22;
+        }
+
+        .cv {
+            width: 100%;
+            max-width: 850px;
+            min-height: 1100px;
+            margin: auto;
+            padding: 20px 15px;
+            background: white;
+        }
+
+        /* HEADER */
+
+        header {
+            text-align: center;
+            margin-bottom: 18px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 0;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        header h2 {
+            font-size: 19px;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .contact {
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        .contact span {
+            margin: 0 12px;
+        }
+
+        /* SECTIONS */
+
+        section {
+            margin-bottom: 14px;
+        }
+
+        section h3 {
+            font-size: 19px;
+            font-weight: normal;
+            text-transform: uppercase;
+            border-bottom: 1px solid #777;
+            padding-bottom: 3px;
+            margin: 0 0 5px 0;
+        }
+
+        p {
+            margin: 3px 0;
+            text-align: justify;
+        }
+
+        /* EXPERIENCE */
+
+        .job {
+            margin-bottom: 8px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .date {
+            white-space: nowrap;
+            font-size: 14px;
+        }
+
+        .company {
+            font-style: italic;
+            margin-top: 0;
+        }
+
+        ul {
+            padding-left: 19px;
+            margin: 8px 0 5px 0;
+        }
+
+        li {
+            padding-left: 0;
+            margin-bottom: 3px;
+        }
+
+        /* EDUCATION */
+
+        .education-item {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 2px;
+        }
+
+        .education-title {
+            font-weight: bold;
+        }
+
+        .school {
+            margin-bottom: 1px;
+        }
+
+        /* SKILLS */
+
+        .skill-line {
+            margin: 2px 0;
+        }
+
+        .skill-line strong {
+            font-weight: bold;
+        }
+
+        /* LANGUAGES */
+
+        .languages span {
+            display: inline-block;
+            margin-right: 17px;
+            padding-right: 15px;
+            border-right: 1px solid #777;
+        }
+
+        .languages span:last-child {
+            border: none;
+        }
+
+        /* RESPONSIVE */
+
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 5px;
+            }
+
+            .cv {
+                padding: 15px 10px;
+            }
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            .job-header {
+                flex-wrap: wrap;
+            }
+
+            .contact span {
+                display: inline-block;
+                margin: 3px;
+            }
+        }
+
+        /* PRINT A4 */
+
+        @page {
+            size: A4;
+            margin: 12mm;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+            }
+
+            .cv {
+                max-width: none;
+                min-height: auto;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- HEADER -->
+    <header>
+        <h1>HOUSSEM MBARKI</h1>
+        <h2>DEVOPS ENGINEER</h2>
+
+        <div class="contact">
+            <span>28642656</span> |
+            <span>mbarkihoussem99@gmail.com</span> |
+            <span>Tozeur, Tunisia</span>
+        </div>
+    </header>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <section>
+        <h3>PROFESSIONAL SUMMARY</h3>
+
+        <p>
+            Diplômé d’un Master Professionnel en DevOps & Cloud et titulaire
+            d’une Licence Appliquée en Informatique, spécialité Développement
+            des Systèmes Informatiques. Expérience en développement
+            d’applications web et mobiles et en déploiement de plateformes
+            cloud-native. Pratique de Kubernetes, Docker, CI/CD,
+            automatisation, DevSecOps et observabilité, avec une expérience
+            sur des architectures microservices.
+        </p>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section>
+        <h3>WORK EXPERIENCE</h3>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">
+                    Stagiaire – Projet de Fin d’Études (PFE), Master DevOps & Cloud
+                </span>
+                <span class="date">03/02/2027 – 28/05/2027</span>
+            </div>
+
+            <p class="company">Fréquence Sintec</p>
+
+            <ul>
+                <li>
+                    Développement d’une plateforme E-Learning basée sur une
+                    architecture microservices avec React, Node.js et MongoDB.
+                </li>
+                <li>
+                    Déploiement de la plateforme sur Kubernetes (K3s) avec
+                    Docker, Helm et ArgoCD.
+                </li>
+                <li>
+                    Automatisation de la chaîne CI/CD avec GitLab CI et Ansible.
+                </li>
+                <li>
+                    Mise en œuvre d’une approche DevSecOps avec Kyverno,
+                    RBAC, Istio (mTLS) et cert-manager.
+                </li>
+                <li>
+                    Intégration de l’observabilité avec Prometheus, Grafana,
+                    Loki, Promtail, Alertmanager et Kiali.
+                </li>
+                <li>
+                    Automatisation de l’infrastructure avec Terraform et
+                    optimisation de la disponibilité avec Horizontal Pod
+                    Autoscaler (HPA).
+                </li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">
+                    Stagiaire – Projet de Fin d’Études (PFE)
+                </span>
+                <span class="date">05/02/2025 – 31/05/2025</span>
+            </div>
+
+            <p class="company">Unfrauded</p>
+
+            <ul>
+                <li>
+                    Participation à la conception et au développement
+                    d’une application mobile de gestion d’événements.
+                </li>
+                <li>
+                    Réalisation des interfaces utilisateur et intégration
+                    des principales fonctionnalités.
+                </li>
+                <li>
+                    Réalisation de tests fonctionnels et amélioration
+                    continue de l’application selon les retours utilisateurs.
+                </li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">
+                    Stagiaire – Développement Full Stack
+                </span>
+                <span class="date">09/01/2024 – 05/02/2024</span>
+            </div>
+
+            <p class="company">iObeya</p>
+
+            <ul>
+                <li>
+                    Participation à la conception et au développement
+                    d’une application mobile de gestion de formation.
+                </li>
+                <li>
+                    Réalisation des interfaces utilisateur et intégration
+                    des principales fonctionnalités.
+                </li>
+                <li>
+                    Réalisation de tests fonctionnels et amélioration
+                    continue de l’application selon les retours utilisateurs.
+                </li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">
+                    Stagiaire – Insurance and Reinsurance, STAR Department
+                </span>
+                <span class="date">09/01/2023 – 05/02/2023</span>
+            </div>
+
+            <p class="company">STAR</p>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+        <h3>EDUCATION</h3>
+
+        <div class="education-item">
+            <span class="education-title">
+                Master spécialisé en DevOps & Cloud
+            </span>
+            <span>2027</span>
+        </div>
+        <p class="school">ISET Tozeur</p>
+
+        <div class="education-item">
+            <span class="education-title">
+                Licence Appliquée en Informatique – Développement des
+                Systèmes Informatiques
+            </span>
+            <span>2025</span>
+        </div>
+        <p class="school">ISET Tozeur</p>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section>
+        <h3>TECHNICAL SKILLS</h3>
+
+        <p class="skill-line">
+            <strong>Cloud & DevOps:</strong>
+            Kubernetes, K3s, Docker, Helm, ArgoCD, GitLab CI,
+            Ansible, Terraform, CI/CD, DevSecOps
+        </p>
+
+        <p class="skill-line">
+            <strong>Security & Platform:</strong>
+            Kyverno, RBAC, Istio (mTLS), cert-manager
+        </p>
+
+        <p class="skill-line">
+            <strong>Observability:</strong>
+            Prometheus, Grafana, Loki, Promtail,
+            Alertmanager, Kiali
+        </p>
+
+        <p class="skill-line">
+            <strong>Development:</strong>
+            React, React Native, Flutter, Node.js,
+            Express, MongoDB
+        </p>
+
+        <p class="skill-line">
+            <strong>Methods:</strong>
+            Agile, Scrum
+        </p>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section>
+        <h3>LANGUAGES</h3>
+
+        <div class="languages">
+            <span>Français</span>
+            <span>Anglais</span>
+            <span>Allemand</span>
+            <span>Arabe</span>
+        </div>
+    </section>
+
+    <!-- ADDITIONAL SKILLS -->
+    <section>
+        <h3>ADDITIONAL SKILLS</h3>
+
+        <p>
+            Conception d’interfaces utilisateur, intégration d’applications,
+            automatisation des déploiements, autonomie, capacité d’adaptation,
+            esprit d’innovation, travail en équipe, implication dans des
+            projets complexes, sens de l’expérience utilisateur.
+            Permis de conduire.
+        </p>
+    </section>
+
+</div>
+
+</body>
+</html>
